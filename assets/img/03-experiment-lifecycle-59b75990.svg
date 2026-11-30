@@ -1,0 +1,67 @@
+<svg viewBox="30 60 1140 220" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <!-- Stage boxes -->
+  <!-- 1: Draft -->
+  <g>
+    <rect x="40" y="70" width="240" height="200" rx="14" fill="#0D0F1F" stroke="#444D65" stroke-width="1.5"/>
+    <circle cx="160" cy="130" r="22" fill="none" stroke="#8891A2" stroke-width="2"/>
+    <text x="160" y="138" text-anchor="middle" fill="#8891A2" font-size="20" font-weight="bold">1</text>
+    <text x="160" y="185" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">Draft</text>
+    <text x="160" y="212" text-anchor="middle" fill="#8891A2" font-size="14">
+      <tspan x="160" dy="0">Configure both</tspan>
+      <tspan x="160" dy="18">variants. No traffic</tspan>
+      <tspan x="160" dy="18">split yet.</tspan>
+    </text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M 288 170 L 320 170" stroke="#444D65" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- 2: Running -->
+  <g>
+    <rect x="330" y="70" width="240" height="200" rx="14" fill="#0D0F1F" stroke="#444D65" stroke-width="1.5"/>
+    <circle cx="450" cy="130" r="22" fill="none" stroke="#00D084" stroke-width="2"/>
+    <text x="450" y="138" text-anchor="middle" fill="#00D084" font-size="20" font-weight="bold">2</text>
+    <text x="450" y="185" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">Running</text>
+    <text x="450" y="212" text-anchor="middle" fill="#8891A2" font-size="14">
+      <tspan x="450" dy="0">Live. Carts split</tspan>
+      <tspan x="450" dy="18">50/50, data</tspan>
+      <tspan x="450" dy="18">accumulating.</tspan>
+    </text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M 578 170 L 610 170" stroke="#444D65" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- 3: Completed -->
+  <g>
+    <rect x="620" y="70" width="240" height="200" rx="14" fill="#0D0F1F" stroke="#444D65" stroke-width="1.5"/>
+    <circle cx="740" cy="130" r="22" fill="none" stroke="#8891A2" stroke-width="2"/>
+    <text x="740" y="138" text-anchor="middle" fill="#8891A2" font-size="20" font-weight="bold">3</text>
+    <text x="740" y="185" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">Completed</text>
+    <text x="740" y="212" text-anchor="middle" fill="#8891A2" font-size="14">
+      <tspan x="740" dy="0">Ended manually or</tspan>
+      <tspan x="740" dy="18">by hitting its time</tspan>
+      <tspan x="740" dy="18">or volume limit.</tspan>
+    </text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <path d="M 868 170 L 900 170" stroke="#444D65" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- 4: Winner Promoted -->
+  <g>
+    <rect x="910" y="70" width="250" height="200" rx="14" fill="#1a3a2a" stroke="#00D084" stroke-width="1.5"/>
+    <circle cx="1035" cy="130" r="22" fill="#00D084"/>
+    <path d="M 1025 130 L 1032 137 L 1046 121" stroke="#0D0F1F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1035" y="185" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">Winner</text>
+    <text x="1035" y="207" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">Promoted</text>
+    <text x="1035" y="230" text-anchor="middle" fill="#5de9b4" font-size="14">Becomes your</text>
+    <text x="1035" y="248" text-anchor="middle" fill="#5de9b4" font-size="14">new default.</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#444D65"/>
+    </marker>
+  </defs>
+</svg>
